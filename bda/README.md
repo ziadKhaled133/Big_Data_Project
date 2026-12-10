@@ -1,5 +1,11 @@
 # Big Data Analytics Final Project: Flight Delays and Cancellations (2015)
 
+> **Repository note:** this document describes the original `submission/`
+> layout. In this GitHub repository the notebooks and scripts are already under
+> `bda/work/`, and the large datasets are not committed. See the root
+> [`README.md`](../README.md) and [`docs/DATASET_SETUP.md`](../docs/DATASET_SETUP.md)
+> for the dataset download and setup instructions that match this repository.
+
 ## 1. Summary
 
 This project builds an end-to-end Big Data pipeline for the Kaggle dataset "2015 Flight Delays and Cancellations" (published by usdot, 5,819,079 US domestic flights). The data is stored in HDFS, cleaned and explored with PySpark and Spark SQL, and used for a performance comparison of Hadoop MapReduce (Hadoop Streaming), PySpark RDD, PySpark DataFrame and Pandas on the same task (average arrival delay per airline). A last phase trains two Spark MLlib models (Logistic Regression and Random Forest) to predict, before departure, whether a flight arrives more than 15 minutes late. Everything runs in one Docker container (Hadoop 3.3.6, PySpark 3.5.1, JupyterLab).

@@ -1,1 +1,72 @@
-flights.csv
+# ---------------------------------------------------------------------------
+# Large datasets (kept locally, never committed)
+# Download/generation instructions: docs/DATASET_SETUP.md
+# ---------------------------------------------------------------------------
+bda/work/data/flights.csv
+bda/work/phase3/flights_10.csv
+bda/work/phase3/flights_50.csv
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+
+# ---------------------------------------------------------------------------
+# Jupyter
+# ---------------------------------------------------------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# Spark / Hadoop local runtime artefacts
+# ---------------------------------------------------------------------------
+spark-warehouse/
+metastore_db/
+derby.log
+hs_err_pid*
+replay_pid*
+
+# ---------------------------------------------------------------------------
+# Test / type-checker caches
+# ---------------------------------------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---------------------------------------------------------------------------
+# Editors and operating systems
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------------------------------------------------------------------
+# Temporary files
+# ---------------------------------------------------------------------------
+*.tmp
+*.temp
+*.bak
+*.swp
+*~

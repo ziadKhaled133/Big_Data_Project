@@ -1,5 +1,12 @@
 # Run Guide: Big Data Analytics Final Project
 
+> **Repository note:** this guide describes the original `submission/` layout.
+> In this GitHub repository the notebooks and scripts are already under
+> `bda/work/`, and the large datasets are not committed. See the root
+> [`README.md`](../README.md) and
+> [`docs/DATASET_SETUP.md`](../docs/DATASET_SETUP.md) for the dataset download and
+> setup instructions that match this repository.
+
 This guide takes you from an empty folder to all results, step by step. Do the steps in order. Each step ends with a "Check" so you know it worked.
 
 ## Before you start
