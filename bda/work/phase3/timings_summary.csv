@@ -1,0 +1,5 @@
+method,10,50,100
+Hadoop MapReduce,5.43,11.16,18.43
+Pandas,0.95,4.34,8.53
+PySpark DataFrame,0.74,1.59,2.48
+PySpark RDD,1.05,3.79,17.03

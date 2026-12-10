@@ -1,0 +1,37 @@
+method,size_pct,run,seconds
+Hadoop MapReduce,10,1,5.20869
+Hadoop MapReduce,10,2,6.03821
+Hadoop MapReduce,10,3,5.03695
+Hadoop MapReduce,50,1,10.9946
+Hadoop MapReduce,50,2,11.2261
+Hadoop MapReduce,50,3,11.2464
+Hadoop MapReduce,100,1,19.1226
+Hadoop MapReduce,100,2,18.0102
+Hadoop MapReduce,100,3,18.1722
+Pandas,10,1,1.153
+Pandas,10,2,0.908
+Pandas,10,3,0.775
+Pandas,50,1,5.203
+Pandas,50,2,3.954
+Pandas,50,3,3.876
+Pandas,100,1,9.561
+Pandas,100,2,7.753
+Pandas,100,3,8.287
+PySpark RDD,10,1,1.025
+PySpark RDD,10,2,1.042
+PySpark RDD,10,3,1.078
+PySpark RDD,50,1,3.889
+PySpark RDD,50,2,3.775
+PySpark RDD,50,3,3.705
+PySpark RDD,100,1,4.681
+PySpark RDD,100,2,5.064
+PySpark RDD,100,3,41.347
+PySpark DataFrame,10,1,0.875
+PySpark DataFrame,10,2,0.71
+PySpark DataFrame,10,3,0.647
+PySpark DataFrame,50,1,1.797
+PySpark DataFrame,50,2,1.534
+PySpark DataFrame,50,3,1.426
+PySpark DataFrame,100,1,2.458
+PySpark DataFrame,100,2,2.482
+PySpark DataFrame,100,3,2.491

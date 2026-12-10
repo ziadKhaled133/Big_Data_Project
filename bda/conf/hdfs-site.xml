@@ -1,0 +1,5 @@
+<configuration>
+  <property><name>dfs.replication</name><value>1</value></property>
+  <property><name>dfs.namenode.name.dir</name><value>/data/nn</value></property>
+  <property><name>dfs.datanode.data.dir</name><value>/data/dn</value></property>
+</configuration>
