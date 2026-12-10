@@ -26,7 +26,6 @@ Big_Data_Project/
 ├── docs/
 │   ├── DATASET_SETUP.md          <- dataset download and placement guide
 │   ├── BDA_Final_Report.pdf
-│   ├── BDA_Part0_Environment_Setup.pdf ... BDA_Part5_Insights_and_Conclusion.pdf
 │   └── screenshots/
 └── bda/
     ├── Dockerfile
@@ -218,7 +217,7 @@ The full expected timing table is in [`bda/README.md`](bda/README.md).
 - [`bda/README.md`](bda/README.md) — detailed project description, design and
   expected results.
 - [`bda/RUN_GUIDE.md`](bda/RUN_GUIDE.md) — step-by-step run guide with checks.
-- `docs/BDA_*.pdf` — the project report and phase reports.
+- `docs/BDA_Final_Report.pdf` — the complete project report.
 
 ## Notes and limitations
 

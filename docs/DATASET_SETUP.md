@@ -178,12 +178,6 @@ Big_Data_Project/
 ├── docs/
 │   ├── DATASET_SETUP.md          <- this file
 │   ├── BDA_Final_Report.pdf
-│   ├── BDA_Part0_Environment_Setup.pdf
-│   ├── BDA_Part1_Dataset_and_HDFS_Storage.pdf
-│   ├── BDA_Part2_Cleaning_and_EDA.pdf
-│   ├── BDA_Part3_Performance_Evaluation.pdf
-│   ├── BDA_Part4_MLlib.pdf
-│   ├── BDA_Part5_Insights_and_Conclusion.pdf
 │   └── screenshots/
 └── bda/
     ├── Dockerfile
