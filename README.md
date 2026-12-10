@@ -113,6 +113,60 @@ awk 'BEGIN{srand(42)} NR==1 || rand()<0.10' /work/data/flights.csv > /work/phase
 awk 'BEGIN{srand(42)} NR==1 || rand()<0.50' /work/data/flights.csv > /work/phase3/flights_50.csv
 ```
 
+## One-command runner (Windows)
+
+After `bda/work/data/flights.csv` is in place, you can start the environment and
+run the complete pipeline with one command.
+
+Double-click:
+
+```text
+bda\RUN_PROJECT.bat
+```
+
+Or run it from PowerShell:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\bda\run_all.ps1
+```
+
+The script is designed to be **resumable** after shutting down the PC:
+
+1. Starts Docker Desktop if needed.
+2. Starts the `bigdata` container.
+3. Waits for JupyterLab and HDFS.
+4. Checks the local datasets.
+5. Generates the Phase 3 samples only if they are missing.
+6. Uploads only the files that are missing from HDFS.
+7. Runs Phase 2, the Phase 3 MapReduce jobs, Phase 3 and Phase 4 in order.
+8. Opens <http://localhost:8888> when finished.
+
+It does **not** delete datasets and never runs `docker compose down -v`.
+
+Useful options:
+
+| Option | Effect |
+|---|---|
+| `-SkipNotebooks` | Start Docker/Jupyter and prepare datasets/HDFS only. |
+| `-Build` | Force a Docker image rebuild. |
+| `-ForceUpload` | Re-upload all datasets to HDFS. |
+| `-ForceSamples` | Regenerate `flights_10.csv` and `flights_50.csv`. |
+| `-NoBrowser` | Do not open JupyterLab automatically. |
+
+Examples:
+
+```powershell
+# Only start Jupyter and prepare the data
+powershell -ExecutionPolicy Bypass -File .\bda\run_all.ps1 -SkipNotebooks
+
+# Rebuild the image and re-upload the data
+powershell -ExecutionPolicy Bypass -File .\bda\run_all.ps1 -Build -ForceUpload
+```
+
+A full run executes all three notebooks and can take a long time. Executed
+copies are written to `bda/work/executed/` so the original notebooks are not
+overwritten.
+
 ## Running the project
 
 Run the phases in order. Shut down each notebook's kernel before opening the

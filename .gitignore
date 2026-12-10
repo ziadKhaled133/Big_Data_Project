@@ -34,6 +34,7 @@ ENV/
 # ---------------------------------------------------------------------------
 .ipynb_checkpoints/
 *.ipynb_checkpoints/
+bda/work/executed/
 
 # ---------------------------------------------------------------------------
 # Spark / Hadoop local runtime artefacts
